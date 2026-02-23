@@ -109,6 +109,7 @@ class PvPlant(Source):
             age_installed=age_installed,
             existing_capacity=installed_capacity,
             project_data=project_data,
+            maximum=maximum_capacity,
         )
 
         self.bus_out_electricity = bus_out_electricity
