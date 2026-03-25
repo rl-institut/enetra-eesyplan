@@ -89,6 +89,9 @@ Documentation = "https://oemof-eesyplan.readthedocs.io/"
 Changelog = "https://oemof-eesyplan.readthedocs.io/en/latest/changelog.html"
 "Issue Tracker" = "https://github.com/oemof/oemof-eesyplan/issues/"
 
+[project.scripts]
+solve_dp = "oemof.eesyplan.datapackage.energy_system:cli"
+
 [tool.ruff]
 extend-exclude = ["static", "ci/templates"]
 line-length = 79
